@@ -1,0 +1,31 @@
+{
+  "name": "ldapcheck",
+  "version": "0.1.0",
+  "description": "Audit LDAP query code for injection shapes",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "ldapcheck": "bin/ldapcheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ldap",
+    "injection",
+    "security",
+    "audit",
+    "linter"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
